@@ -1,0 +1,5 @@
+Designator,Qty,Component,Value / Description,Footprint / Package,MPN,LCSC Part #
+U1,1,NFC Tag IC,"NXP NTAG I2C plus 1K (13.56 MHz)",XQFN-8,NT3H2111W0FHKH,C710403
+D1,1,Indicator LED,"Yellow SMD LED (Vf 1.8V-2.4V)",0805,KT-0805Y,C2296
+R1,1,Resistor,"47 Ohm 1/10W 1%",0603,RC0603FR-0747RL,C23179
+C1,1,Capacitor,"220nF (0.22uF) X7R >=10V",0603,0603B224K500NT,C21120
