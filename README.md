@@ -1,8 +1,8 @@
-#NFC CARD FOR HACKCLUB ADVENT:	
+## NFC CARD FOR HACKCLUB ADVENT:	
 
 its an nfc card, and i made a custom design ( svg ), using ai because i didnt know svg ( i will learn svg )
 
-##List of Materials:
+## List of Materials:
 
 NT3H2111W0FHKH NFC chip
 
